@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.mp4
+*.pptx
+*.png
+.DS_Store

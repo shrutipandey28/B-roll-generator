@@ -1,0 +1,14 @@
+{
+  "broll_items": [
+    {
+      "title": "Information Overload",
+      "template_type": "four_point_list",
+      "content": [
+        "Too many tutorials",
+        "Too many courses",
+        "No roadmap",
+        "Information fatigue"
+      ]
+    }
+  ]
+}

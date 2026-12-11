@@ -1,0 +1,17 @@
+Video Upload
+↓
+Whisper
+↓
+transcript.json
+↓
+Gemini
+↓
+broll_plan.json
+↓
+PPT Generation
+↓
+slide1.png
+↓
+FFmpeg
+↓
+final_video.mp4

@@ -1,0 +1,25 @@
+{
+  "broll_items": [
+    {
+      "title": "Editor Compensation",
+      "start": 16.96,
+      "end": 29.92,
+      "template_type": "four_point_list",
+      "content": []
+    },
+    {
+      "title": "Key Responsibilities & Qualifications",
+      "start": 23.84,
+      "end": 47.44,
+      "template_type": "four_point_list",
+      "content": []
+    },
+    {
+      "title": "Essential Software & Skills",
+      "start": 47.44,
+      "end": 53.6,
+      "template_type": "four_point_list",
+      "content": []
+    }
+  ]
+}
